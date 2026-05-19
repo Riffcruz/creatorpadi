@@ -1,0 +1,1 @@
+RealtimeSTT[faster-whisper]==0.3.104
