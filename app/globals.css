@@ -240,7 +240,6 @@ button {
   overflow: auto;
   -webkit-overflow-scrolling: touch;
   padding: 126px 16px 48px;
-  scroll-behavior: smooth;
   outline: none;
   scrollbar-width: none;
   transition: bottom 200ms ease;
